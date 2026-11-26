@@ -61,6 +61,7 @@
 [[Indian Fried Rice (Fodni Bhaat)]]
 [[Kadai Paneer]]
 [[Kadhi Pakora]]
+[[Keto Tawa Paneer]]
 [[Makhani Sauce]]
 [[Mint Chutney]]
 [[One pot Dal (Red Lentils)]]
